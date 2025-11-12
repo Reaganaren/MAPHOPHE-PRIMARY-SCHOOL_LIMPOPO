@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Maphophe Primary School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Maphophe Primary School</h1>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="subjects.html">Subjects</a>
+        <a href="staff.html">Staff</a>
+        <a href="news.html">News / Events</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <h2>Contact Us</h2>
+    <p>Phone / WhatsApp: <strong>061 209 5150</strong></p>
+    <p>Email: <strong>[school-email@domain.com]</strong> (replace with real email)</p>
+
+    <h3>Send a message</h3>
+    <!-- simple mailto form fallback: it opens the user's email client -->
+    <form action="mailto:school-email@domain.com" method="post" enctype="text/plain">
+      <label>Name<br/><input type="text" name="Name" /></label><br/>
+      <label>Email<br/><input type="email" name="Email" /></label><br/>
+      <label>Message<br/><textarea name="Message" rows="6"></textarea></label><br/>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p class="note">Tip: replace the email address with your school's real email to receive messages.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year6"></span> Maphophe Primary School — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
