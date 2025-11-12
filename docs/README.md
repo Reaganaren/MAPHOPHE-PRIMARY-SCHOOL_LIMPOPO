@@ -1,0 +1,7 @@
+[index.html](https://github.com/user-attachments/files/23512008/index.html)
+[news.html](https://github.com/user-attachments/files/23512012/news.html)[contact.html](https://github.com/user-attachments/files/23512030/contact.html)
+[about.html](https://github.com/user-attachments/files/23512026/about.html)
+[subjects.html](https://github.com/user-attachments/files/23512023/subjects.html)
+[style.css](https://github.com/user-attachments/files/23512020/style.css)
+[staff.html](https://github.com/user-attachments/files/23512018/staff.html)
+[script.js](https://github.com/user-attachments/files/23512015/script.js)
